@@ -12,6 +12,8 @@ No install, no signup, no account. Open a page, become the attacker.
 > challenge does not claim unbreakability. It claims that four specific
 > attacks fail, and it hands you the code to try a fifth.
 
+> **Looking for the mobile app?** [SETU Mobile v2 · Android and iOS source](https://github.com/Parveen117/Publications/tree/main/setu/mobile) includes a local relay, hybrid pairing, EMK verification and 49 tests. This folder preserves the earlier v1 browser challenge.
+
 ## Start here
 
 | Artifact | What it is |

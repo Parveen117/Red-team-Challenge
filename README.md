@@ -12,6 +12,8 @@
 > **Patent pending — rights reserved.** The repository owner confirms filed PCT and/or provisional patent applications in the related invention portfolio. This notice applies to subject matter supported by the applicable pending filings. Public disclosure is not intended to waive patent rights. Existing licences and permissions remain effective. See [PATENT_NOTICE.md](PATENT_NOTICE.md).
 <!-- patent-status-notice:end -->
 
+> **[SETU Mobile v2 · Android and iOS source](https://github.com/Parveen117/Publications/tree/main/setu/mobile)** is available in Publications. Its [local relay test](https://github.com/Parveen117/Publications/blob/main/setu/mobile/tests/local-relay.test.ts) changes the counter after a signed submission and retries the original encrypted message. The [SETU Connect v1 challenge](setu_connect_v1/) below keeps its original rules and scope.
+
 > **Research record:** [Dated snapshot, content hashes and archive links](RESEARCH_PROVENANCE.md) · [Canonical repository governance](GOVERNANCE.md). Cite the exact version used.
 
 
