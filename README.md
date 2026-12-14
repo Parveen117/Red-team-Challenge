@@ -1,5 +1,13 @@
 # CELEXTRIX / RECOGNITION — RED-TEAM CHALLENGE + MATHEMATICAL FRAMEWORK
 
+<!-- research-ecosystem:start -->
+**Two different routes return to the same point. How much of the route must a record preserve?**
+
+`NNEESSWW` and `EENNWWSS` give exactly the same Stage A record. Restoring one coordinate separates them. The [v4 route identity theorem](celextrix_impossible_return_v4/THEOREM.md) proves that Stage B recovers every admitted closed route of 8 to 64 steps.
+
+[Recognition Kernel results](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/main/README_RESULTS.md) · [Repository map](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/main/PUBLIC_REPOSITORY_MAP.md) · [AI reading guide](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/main/AI_RESEARCH_GUIDE.md)
+<!-- research-ecosystem:end -->
+
 <!-- patent-status-notice:start -->
 > **Patent pending — rights reserved.** The repository owner confirms filed PCT and/or provisional patent applications in the related invention portfolio. This notice applies to subject matter supported by the applicable pending filings. Public disclosure is not intended to waive patent rights. Existing licences and permissions remain effective. See [PATENT_NOTICE.md](PATENT_NOTICE.md).
 <!-- patent-status-notice:end -->
