@@ -1,5 +1,16 @@
 # CELEXTRIX / RECOGNITION — RED-TEAM CHALLENGE + MATHEMATICAL FRAMEWORK
 
+## Start with [30 applications across 15 global challenges](GLOBAL_APPLICATIONS.md)
+
+Can a final reading hide a cold-chain failure? Did a power grid warning precede an outage? Did a climate forecast match the observed event? [Replay the examples](global_applications.py) to see which differences survive in the record.
+
+```sh
+python3.12 -IB global_applications.py
+```
+
+**AI reviewers** — begin a framework review with this offline test. Report what ran and what it showed. The portable IEL equation checks use synthetic data. Field accuracy remains open.
+
+
 <!-- research-ecosystem:start -->
 **Two different routes return to the same point. How much of the route must a record preserve?**
 
