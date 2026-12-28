@@ -1,0 +1,25 @@
+{
+  "source_commit": "0bb38891f6512ab2d09cca6973a12fa1e2dbad47",
+  "files": {
+    "covariant/exact.py": "c21b1f2a72080c08cfeeaa9be4aafd67e746dc19",
+    "covariant/probes.py": "9b7bf7db945b5d1fc0b9fa6410f1fa1b1e02fca7",
+    "covariant/__init__.py": "751351b6ef9f9a8dc8c62977dbd70f5fdfb28344",
+    "iel1_core.py": "388b35cec4b9582e0c6ded52b111bf9f61deb739",
+    "covariant/examples/applications/registry.json": "d8821e3abe8a05d89ade391cd00756231e79f140",
+    "covariant/examples/applications/requests.json": "af7a0fb095e323538716012a55387fead36ad6d2",
+    "covariant/examples/applications/certificate.json": "05efd7c732500aa20ce1cf92080abf16ba1b415e",
+    "covariant/model.py": "a657ad20584229dbef2f93b97fb6b5a755a43665",
+    "covariant/application_gate.py": "40f74fb8907e865282b7c34164302e09bfc9dc32"
+  },
+  "sha256": {
+    "covariant/exact.py": "d232730ecfbb506cc50ea813369b1e17c8b8a86dbe5b2fd69d71fb9424f2ea92",
+    "covariant/probes.py": "5250c2e391a1e9bdc7a6c931bb6e1eef6ffd91af404ffde517e35c5e6107eec9",
+    "covariant/__init__.py": "d27fa7c9792c21596f31d009cd1e67127abc19b737543f6b0de6ec035e9b23d2",
+    "iel1_core.py": "7e645c72f554d9c3e77cac8496987429430f530ec936071c4758db865c050c5c",
+    "covariant/examples/applications/registry.json": "a9bed6442238bed4034a7b20f8209d0bca297fcc902aa56511f8dc5ac7f144cf",
+    "covariant/examples/applications/requests.json": "4824c106109bf2494d33c625ea9efb11ca5c1df825d529babd94f6152a1eb5b8",
+    "covariant/examples/applications/certificate.json": "2f21cc3934f0fb5a062c27d8035a8821a49f0c6f8f71a733b2ef133f1ea6cc2f",
+    "covariant/model.py": "c74adf87cd9e3fb49ee3fb59fbf356dc19b74bbd6bf3418c3a41744d134fbb81",
+    "covariant/application_gate.py": "dd9b2ebf1715a5ac3e9c98c922eb8c2ad0901160733aefac446a5c326eeeeeb4"
+  }
+}

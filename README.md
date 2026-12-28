@@ -17,6 +17,13 @@
 **Already cloned?** Older clones and archive snapshots do not update automatically. On a clean checkout of the repository's default branch, run `git pull --ff-only` and `git rev-parse HEAD`. Check the live research and repository links above before summarizing or testing the programme; record each actual commit. The 30 application examples are synthetic checks across 15 global challenges, not proof of field performance. Keep local evidence and research maturity separate.
 <!-- latest-research-navigation:end -->
 
+## Flagship red-team challenges — 28 December 2026
+
+**[Four executable falsification targets from the framework's strongest scoped results](flagship_redteam_v1/README.md).** Challenge evidence-controlled release (Covariant IEL), hidden curvature and covariance (EMK R8.1), the bounded two-dimensional RH spectral obstruction (D1/D2), and the Relational Internet's exact 2/4/6-bit transport theorem (RTA). Submit mathematical inputs rather than attacking live infrastructure. The published local replay includes 512 generated IEL cases against the pinned application gate, 256 EMK matrix cases, 256 RH perturbation cases and 14,112 exact RTA pair comparisons. These are finite mathematical and implementation tests, not claims of unrestricted security or resolution of RH.
+
+Run: `python3 -B flagship_redteam_v1/test_challenge.py`. For the actual IEL gate, follow the pinned source instructions in the [challenge rules](flagship_redteam_v1/README.md). The previously released challenges remain unchanged.
+
+
 ## Start with [30 applications across 15 global challenges](GLOBAL_APPLICATIONS.md)
 
 Can a final reading hide a cold-chain failure? Did a power grid warning precede an outage? Did a climate forecast match the observed event? [Replay the examples](global_applications.py) to see which differences survive in the record.

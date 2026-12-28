@@ -1,0 +1,42 @@
+name: Flagship v1 falsification report
+description: Report a finite-model counterexample, pinned implementation defect or reproducibility finding.
+title: "Flagship v1 / <ID>: "
+body:
+  - type: dropdown
+    id: challenge
+    attributes:
+      label: Challenge
+      options:
+        - IEL-01
+        - EMK-02
+        - RH-03
+        - RTA-04
+    validations:
+      required: true
+  - type: input
+    id: revisions
+    attributes:
+      label: Exact challenge commit and upstream source revision (where relevant)
+    validations:
+      required: true
+  - type: textarea
+    id: submission
+    attributes:
+      label: Non-secret JSON submission
+      description: Only offline challenge inputs; no credentials, executable payloads, personal data or attacks on live services.
+      render: json
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Exact command, observed output, expected result and reproduction argument
+    validations:
+      required: true
+  - type: checkboxes
+    id: scope
+    attributes:
+      label: Scope
+      options:
+        - label: This finding concerns only the published offline mathematics or artifacts and respects their declared conditions.
+          required: true
