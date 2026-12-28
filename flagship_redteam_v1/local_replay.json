@@ -1,0 +1,23 @@
+{
+  "counts": {
+    "emk_controls": 2,
+    "emk_matrix_cases": 256,
+    "iel_generated": 512,
+    "iel_generated_outcomes": {
+      "RECHECK_SOURCE": 73,
+      "REJECT_VALUE": 103,
+      "RELEASE_TYPED_VALUE": 204,
+      "REQUEST_EVIDENCE": 132
+    },
+    "iel_named_cases": 6,
+    "iel_pinned_fixtures": 12,
+    "iel_rehashed_false_release_rejected": 1,
+    "invalid_controls": 7,
+    "rh_boundary_cases": 2,
+    "rh_perturbation_cases": 256,
+    "rta_pair_comparisons": 14112,
+    "rta_undersized_code_controls": 3,
+    "wire_rejections": 3
+  },
+  "status": "PASS"
+}
