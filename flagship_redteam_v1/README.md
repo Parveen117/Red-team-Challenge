@@ -11,6 +11,17 @@
 
 The first target compares the actual pinned Covariant IEL application gate with a separately implemented rank oracle; the last independently reconstructs the complete seven-boundary graph and checks the pinned source's color tables. EMK and RH are transparent mathematical challenge/reference surfaces; they do not depend on a secret oracle.
 
+## From mathematical challenge to engineering solution
+
+The purpose of the suite is not simply to find data that can defeat a checker. It is to test the conditions under which a useful distinction cannot be lost: whether evidence forces a decision, whether a reduced model omits an essential interaction, whether a spectral sign survives a bounded perturbation, and whether a transmitted word supplies exactly the missing distinction. These are foundational components for engineering reliable systems. They complement rather than replace authentication, encryption, authorization, calibration and experimental testing.
+
+| ID | Reader-facing question | What the result enables |
+| --- | --- | --- |
+| IEL-01 | Can an AI or automated service confidently release a value that the evidence does not determine? | Evidence-controlled decisions and replayable receipts for typed claims. |
+| EMK-02 | Can a sensor or reduced model report everything as normal while an unobserved interaction changes the underlying model? | Observability analysis and principled selection of complementary information. |
+| RH-03 | Can a change of coordinates or bounded residual conceal an indefinite spectral pair? | Robust sign certificates in the specified moment model. |
+| RTA-04 | How many new bits does a receiver actually need, given what it already knows? | Exact resource-aware, zero-error communication in the declared finite transport model. |
+
 ## Run locally
 
 Python 3.11 or later; no packages, network, live targets or privileged access are needed for the finite verifier.
@@ -36,6 +47,12 @@ Without that checkout, IEL returns `ORACLE_ONLY`, not an implementation verdict.
 
 ## IEL-01 — Break evidence before action
 
+**Why it matters — computable trust for real decisions.** Imagine a bank has authenticated records showing that two transactions total 5 units. A system proposes that one transaction was 3 units. The sum alone cannot establish that assertion: multiple compatible histories remain. The gate proves whether the claim is forced, contradicted or unresolved instead of trusting confidence, presentation or a newly calculated hash.
+
+- **Applications:** numeric AI answer certification, payment reconciliation, examination totals, equipment readings and regulated approval workflows. A verified answer can carry the observation contract, its exact verdict and a replayable receipt.
+- **Engineering mechanism:** use independently authenticated observations as an operator-controlled registry; evaluate the proposed exact value; request a missing observation or withhold the release when the evidence is insufficient. Typed replay checks the decision itself, not merely a commitment to it. Coordinate covariance keeps the verdict consistent across equivalent declared representations.
+- **Present boundary:** the pinned gate works for exact rational linear observations and typed claims. Authentication, access controls, selecting the right claim, nonlinear or noisy evidence and legally valid authorization require domain-specific integration. A mathematically certified total is not by itself permission to transfer money.
+
 **Source:** [Covariant IEL application-gate theorem and operational contract](https://github.com/Parveen117/IEL-Information-Entropy-Ledger/blob/0bb38891f6512ab2d09cca6973a12fa1e2dbad47/covariant/APPLICATION_GATE.md) · [actual gate](https://github.com/Parveen117/IEL-Information-Entropy-Ledger/blob/0bb38891f6512ab2d09cca6973a12fa1e2dbad47/covariant/application_gate.py).
 
 Let the operator's exact observation contract be `Ax=y`, with a proposed equality `tx=v`. The independent oracle compares the ranks of the coefficient and augmented matrices. If observations are inconsistent, recheck; if the claim cannot hold in any completion, reject; if it holds in all completions, release; otherwise request evidence. If `x=S u` with invertible S, the systems `Ax=y, tx=v` and `ASu=y, tSu=v` have bijective solution sets. All four verdicts are invariant, not merely correct on a sample.
@@ -45,6 +62,12 @@ Let the operator's exact observation contract be `Ax=y`, with a proposed equalit
 The source-replay tests also produce a freshly committed but false release, using the genuine IEL commitment routine; typed replay must reject it. This is stronger than checking the digest alone. It does not prove security of arbitrary AI-generated text, private accounts or authorization.
 
 ## EMK-02 — Break the retained-complement identity
+
+**Why it matters — safety beyond the visible reading.** A system observed through only a subset of its state can appear flat or settled even when the full ordered dynamics are not. Conversely, a reduced observation can exhibit a nonzero commutator even if the full one vanishes. The missing contribution is an explicit complement term, not a vague appeal to hidden information.
+
+- **Applications:** engineering diagnostics, sensor and observer design, coupled-system monitoring, model reduction, quantum-control verification and simulation assurance. For example, if a reduced controller model claims that two successive actions commute, the correction identifies the intermediate discarded-channel contribution that must be evaluated before accepting the claim.
+- **Engineering mechanism:** declare the retained projector and all required operator products; measure or reconstruct complementary contributions; use the identity to reconcile full and reduced model responses, including equivalent changes of reference. This provides a precise model-validation obligation.
+- **Present boundary:** the general identity is algebraic for an idempotent projector and compatible actions; the challenge uses exact 2–4 dimensional rational matrices. Determining physical operators, observability, stability, sensor noise and real-world safety outcomes must be tested separately. A flat reduced readout alone is not a safety certificate.
 
 **Source:** [R8.1, native EMK compression and observation](https://github.com/Parveen117/Recognition-Physics-Derivations/blob/8f7e93066c3ee319cd3c34783ba992dfaabd2afd/02-relational-response/CURVATURE_OBSERVATION_R8.md).
 
@@ -59,6 +82,12 @@ The retained-complement term is the missing curvature in the projection. Conjuga
 **Submission:** give A, B, P and basis S of dimension 2–4, exact rational entries. Two built-in negative controls show full curved/reduced flat and full flat/reduced curved. Both are expected, and finding another is a blindness control, not a contradiction. A valid failure of the identity or of its covariance is a mathematical/reference-computation finding. The reduced-flat case does not prove that the full commutator is zero; no physical gravity or variable-projector law is asserted.
 
 ## RH-03 — Break the two-dimensional spectral obstruction
+
+**Why it matters — verification that survives a change of representation.** A large spectral model may contain an indefinite contribution that is hard to see among other modes. Once a conjugate nonreal pair is isolated with a certified residual bound, the sign of its two-dimensional moment block cannot be made positive by an invertible real change of basis.
+
+- **Applications:** proof verification, spectral numerical algorithms and scientific-model assurance in domains where a moment representation and controlled residual are available. A verification tool can require a robust negative-determinant witness rather than trusting an apparent sign from a single coordinate representation or floating-point output.
+- **Engineering mechanism:** construct the appropriate two-observer compression, independently certify the residual bound, calculate an exact or rigorously enclosed determinant, and retain a reproducible sign certificate. The same conditional test can be reviewed by different implementations.
+- **Present boundary:** this is a rigorous finite obstruction drawn from the RH development, not a claim that every spectral anomaly has been isolated, that a general control system is unstable, or that RH is proved. Actual-source separation, the all-order positivity condition and domain-adapter validation remain distinct. Its immediate application is mathematical assurance; broader engineering use depends on a valid spectral model.
 
 **Source:** [Publications D1–D3: finite observer detection](https://github.com/Parveen117/Publications/blob/07dc290add2577dd9f95d27d352f4cf00e0c8f70/RH_FINITE_OBSERVER_DETECTOR.md).
 
@@ -82,6 +111,12 @@ Since |z|<1, 0<y²<1. Congruence by an invertible real S multiplies the determin
 **Submission:** [rh-pair.json](examples/rh-pair.json) declares z and weight as real/imaginary pairs, a symmetric tail and an invertible real basis. The admitted tail bound matters: a large, unconstrained tail can mask the pair. This is the local algebraic part of the actual-source D1/D2 argument, not an actual detected off-line zeta zero, a fixed-size RH test or a proof of RH. The actual-source isolation and all-order positivity conditions remain separate.
 
 ## RTA-04 — Break the Relational Internet transport limit
+
+**Why it matters — send missing knowledge, not redundant information.** Two endpoints may already share a great deal of information. A useful message need only distinguish the possibilities that remain compatible with the receiver's reading. If a sender uses fewer bits than the proved lower bound, at least two required answers become indistinguishable; if it uses the certified encoder, every admitted ambiguity is resolved.
+
+- **Applications:** low-bandwidth and intermittently connected systems, distributed sensors, resource-constrained devices, revision transfer and future relational-communication protocols. The exact 2/4/6-bit model is a concrete example of communication adapted to receiver knowledge and uncertainty.
+- **Engineering mechanism:** establish shared side information, construct the ambiguity graph from the declared observation model, choose a verified code, and increase the message width as observation error crosses a certified threshold. A decoder must reject inconsistent words or readings.
+- **Present boundary:** the published threshold applies to the 64 phase pairs, four common-axis receivers and independent bounded coordinate errors; it neither guarantees universal compression nor counts headers, authentication, side-information acquisition or error-recovery overhead. The Relational Internet implementation contains local SETU exchanges and simulated phase transport. Operational networking and physical quantum links need their own end-to-end tests.
 
 **Source:** [Relational Transport Algebra RTA-1–5](https://github.com/Parveen117/quantum-classical-provisional/blob/2cc96563ffe4592e56f1c17b626b1c0a551c1ed9/rta/PROOFS.md) · [frozen source certificate](https://github.com/Parveen117/quantum-classical-provisional/blob/2cc96563ffe4592e56f1c17b626b1c0a551c1ed9/rta/certificate.json).
 
