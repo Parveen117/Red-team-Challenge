@@ -87,6 +87,12 @@ They should not be marketed as if they were the same kind of black-box red-team 
 
 The default branch is `main`. All versions are intentionally preserved.
 
+## Curvature-Safe Cryptography — quantum-resistance research challenge
+
+[Challenge specification, pinned source, offline replay and results](https://github.com/Monty-Dabas/Red-team-Challenge/blob/116b8e2c4fbb5497a4b05024a89912d9884b7da3/curvature_crypto/README.md) · [Recorded result](https://github.com/Monty-Dabas/Red-team-Challenge/blob/116b8e2c4fbb5497a4b05024a89912d9884b7da3/curvature_crypto/RESULT.json).
+
+Test the existing curvature recognition layer separately from its standard SHA-256/HMAC anchor. The first synthetic replay accepted 32/32 valid certificates and rejected 32/32 unsigned metric modifications and 32/32 wrong-key checks. Two distinct paths with equal geometry summaries establish a readout limitation, not an authentication forgery. A classical simulation of ideal Grover search over deliberately tiny 4–8-bit public fixtures is included; no QPU or full-strength attack was performed. **Unbreakability and quantum resistance of the composed protocol remain unproved.** Independent reviewers are invited to test the specified synthetic scope and report counterexamples under the responsible disclosure rules.
+
 ## SETU Connect v1 — live browser challenge
 
 A second, different kind of target: a working communication protocol for
