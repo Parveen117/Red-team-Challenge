@@ -1,0 +1,21 @@
+{
+  "counts": {
+    "common_frame_verdicts": 512,
+    "one_step_interventions_held": 3072,
+    "prefix_matrix_oracle_histories": 256,
+    "same_endpoint_changed_interventions": 256,
+    "unchanged_histories_accepted": 256
+  },
+  "event_schedule_mismatch_held": true,
+  "passive_physical_observation_or_unconditional_cryptographic_security_proved": false,
+  "scope": "finite exact group-valued supplied histories; independent 2x2 matrix oracle",
+  "source_commit": "b6fa6c1ae703aea3b1cb498f0b7bc886b0e932a7",
+  "source_sha256": {
+    "__init__.py": "a11dc9571777c145c3283896335fe15ca73b28e3089f74bdd89ba4907faa12c7",
+    "curvature_safe.py": "ef6c1be03b241c93ad251ae33a5be8ce4bcbca2a78e33d233e90b7a1aff8dcb8",
+    "hash_agility.py": "b2307523ccd436416c09f46f8b47ed2917a8b59d7743956da96d04465261b244",
+    "ledger.py": "7c6d5992ae5060c50cbcbf83bc7bc6d92fa51c2ebe70040b7b528981c198e55c",
+    "native_observer_guard.py": "50b745ebaacd7df3887c608ab6a300d536ace1d157d0a5a60d63d75e55296ed3"
+  },
+  "trusted_expected_path_and_faithful_observed_input_required": true
+}

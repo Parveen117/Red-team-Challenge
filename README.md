@@ -87,6 +87,16 @@ They should not be marketed as if they were the same kind of black-box red-team 
 
 The default branch is `main`. All versions are intentionally preserved.
 
+## Curvature-Safe Cryptography — quantum-resistance research challenge
+
+**Round 3 — native EMK observer intervention:** [NOI-1/2 proof-linked replay](curvature_crypto/README_OBSERVER.md) · [recorded results](curvature_crypto/RESULT_OBSERVER.json). All 3,072 one-step substitutions and 256 same-endpoint changed histories were held; 256 unchanged histories accepted, 512 common-reference verdicts preserved. Exact detection under trusted reference, faithful observations and retained prefixes is independent of adversary computational power. This is not a standalone proof of encryption hardness or passive physical observer backaction. Local replay in both Python modes; independent review and CI pending.
+
+**Round 2 — exact EMK seam memory + ML-DSA-65 candidate:** [new proof-linked replay](curvature_crypto/README_V2.md) · [recorded v2 results](curvature_crypto/RESULT_V2.json). 10,140 finite exact path roundtrips, zero full-record aliases; four targeted counterpairs distinguished, including two equal-visible-summary pairs. Actual ML-DSA-65: 32 genuine signatures accepted, 224 mutation/wrong-key/context/canonicalization controls rejected. The mathematical authentication reduction is conditional on ML-DSA-65 quantum unforgeability in its declared classical-signing-query model; no new geometry-derived hardness or hardware quantum break. v1 adverse result retained.
+
+[Challenge specification, pinned source, offline replay and results](https://github.com/Monty-Dabas/Red-team-Challenge/blob/116b8e2c4fbb5497a4b05024a89912d9884b7da3/curvature_crypto/README.md) · [Recorded result](https://github.com/Monty-Dabas/Red-team-Challenge/blob/116b8e2c4fbb5497a4b05024a89912d9884b7da3/curvature_crypto/RESULT.json).
+
+Test the existing curvature recognition layer separately from its standard SHA-256/HMAC anchor. The first synthetic replay accepted 32/32 valid certificates and rejected 32/32 unsigned metric modifications and 32/32 wrong-key checks. Two distinct paths with equal geometry summaries establish a readout limitation, not an authentication forgery. A classical simulation of ideal Grover search over deliberately tiny 4–8-bit public fixtures is included; no QPU or full-strength attack was performed. **Unbreakability and quantum resistance of the composed protocol remain unproved.** Independent reviewers are invited to test the specified synthetic scope and report counterexamples under the responsible disclosure rules.
+
 ## SETU Connect v1 — live browser challenge
 
 A second, different kind of target: a working communication protocol for

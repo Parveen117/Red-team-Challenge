@@ -1,0 +1,48 @@
+{
+  "actual_quantum_hardware": false,
+  "classical_synthetic_controls": {
+    "unsigned_metric_edit_refused": 32,
+    "valid_certificate_accepted": 32,
+    "wrong_fixture_key_refused": 32
+  },
+  "full_strength_cryptographic_break_demonstrated": false,
+  "geometry": {
+    "changed_holonomy_detected": true,
+    "changed_turn_detected": true,
+    "distinct_paths_equal_summary": true,
+    "raw_path_identity_inferred_from_summary": false,
+    "valid_fixture_certificates": 2
+  },
+  "quantum_toy_only": [
+    {
+      "classical_uniform_mean_queries": 8.5,
+      "ideal_oracle_rounds": 3,
+      "key_bits": 4,
+      "simulated_success_probability": 0.961318969727,
+      "toy_space": 16
+    },
+    {
+      "classical_uniform_mean_queries": 32.5,
+      "ideal_oracle_rounds": 6,
+      "key_bits": 6,
+      "simulated_success_probability": 0.996585680787,
+      "toy_space": 64
+    },
+    {
+      "classical_uniform_mean_queries": 128.5,
+      "ideal_oracle_rounds": 12,
+      "key_bits": 8,
+      "simulated_success_probability": 0.999947042103,
+      "toy_space": 256
+    }
+  ],
+  "scope": "synthetic recognition/authentication controls and ideal small-key search simulation",
+  "source_commit": "efb9284e0d153a04d2824761949d5c43c5e77bc8",
+  "source_sha256": {
+    "__init__.py": "a11dc9571777c145c3283896335fe15ca73b28e3089f74bdd89ba4907faa12c7",
+    "curvature_safe.py": "ef6c1be03b241c93ad251ae33a5be8ce4bcbca2a78e33d233e90b7a1aff8dcb8",
+    "hash_agility.py": "b2307523ccd436416c09f46f8b47ed2917a8b59d7743956da96d04465261b244",
+    "ledger.py": "7c6d5992ae5060c50cbcbf83bc7bc6d92fa51c2ebe70040b7b528981c198e55c"
+  },
+  "unbreakability_proved": false
+}
